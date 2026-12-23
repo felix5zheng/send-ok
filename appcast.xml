@@ -3,6 +3,26 @@
     <channel>
         <title>傳送都ok</title>
         <item>
+            <title>1.4</title>
+            <pubDate>Wed, 23 Dec 2026 14:42:07 +0800</pubDate>
+            <link>https://imokahhhh.com/send-ok</link>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>傳送都ok 1.4</h2>
+<ul>
+  <li>待機更省電：平常完全不動，按著滑鼠拖曳時才檢查有沒有在拖檔案。</li>
+  <li>不能用 AirDrop 傳的檔案，展開時就會先告訴你原因，例如檔案已經不在原來的位置、沒有讀取權限。以前要放開之後才說「AirDrop 沒回應」。</li>
+  <li>放開之後，AirDrop 視窗更快出現。</li>
+  <li>快速把檔案拖到瀏海時，更準確抓到開始拖曳的那一刻。</li>
+  <li>進度和剩餘時間改成照你的 Mac 實際傳送的速度估算，用越久越準；資料夾也會計算大小。</li>
+  <li>自己把 AirDrop 視窗關掉時，會顯示「已在背景傳送，無法確認結果」，不再直接說已送出。</li>
+  <li>不再需要控制 Finder 的權限。</li>
+</ul>
+]]></description>
+            <enclosure url="https://imokahhhh.com/send-ok/downloads/SendOK-1.4.dmg" length="2097793" type="application/octet-stream" sparkle:edSignature="2Pnyprz0AzUJM4Tvnhcvkok2tYUnYgm7rFaDhnbT6TDAEAmajo1YbUouriVDbm2A9M6cSOd9MI2/c0yx8RiFBw=="/>
+        </item>
+        <item>
             <title>1.3</title>
             <pubDate>Sat, 05 Dec 2026 15:55:05 +0800</pubDate>
             <link>https://imokahhhh.com/send-ok</link>
@@ -35,21 +55,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://imokahhhh.com/send-ok/downloads/SendOK-1.2.dmg" length="2212832" type="application/octet-stream" sparkle:edSignature="pdOZB4pGM+F5iw7caSI+Ei5owbOwIP9mNAdKEXzwPTzeyrQgIkOmWs2kU+jr7ary3q3T3HSjpgH5A0n1tEjtAQ=="/>
-        </item>
-        <item>
-            <title>1.1</title>
-            <pubDate>Mon, 09 Nov 2026 21:51:24 +0800</pubDate>
-            <link>https://imokahhhh.com/send-ok</link>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>傳送都ok 1.1</h2>
-<ul>
-  <li>自動更新改成全自動：有新版本時在背景自己下載，沒在傳送時自己安裝並重新開啟，不用再按任何按鈕。</li>
-  <li>選單拿掉「預覽展開動畫」。</li>
-</ul>
-]]></description>
-            <enclosure url="https://imokahhhh.com/send-ok/downloads/SendOK-1.1.dmg" length="2111057" type="application/octet-stream" sparkle:edSignature="Uq/pgUUsWbda9WVtR8CN9W0j3r7I4sSCJwigMbvfefIy8ba1j4v30wjSkqexuaFG8HZqAfHXtff1qJG9N/J2Bg=="/>
         </item>
     </channel>
 </rss>
